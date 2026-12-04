@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173d2b">
+  <meta name="description" content="Agricultural farm for sale in Muwaya Village, Nkole Chiefdom, Kapiri Mposhi, Central Province, Zambia. Explore the farm's orchard, livestock, water infrastructure and agricultural assets.">
+  <meta property="og:title" content="Agricultural Farm for Sale — Muwaya, Kapiri Mposhi">
+  <meta property="og:description" content="A 50-acre agricultural farm with orchard, livestock, water infrastructure and accommodation in Central Province, Zambia.">
+  <meta property="og:type" content="website">
+  <title>Agricultural Farm for Sale — Muwaya, Kapiri Mposhi</title>
+  <link rel="preconnect" href="https://ik.imagekit.io">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #173d2b;
+      --forest-2: #214c36;
+      --forest-dark: #102b1e;
+      --gold: #c5a56a;
+      --gold-light: #e2d2ae;
+      --cream: #f7f5ef;
+      --paper: #fffefa;
+      --ink: #202923;
+      --muted: #69736c;
+      --line: #e5e5dc;
+      --shadow: 0 18px 50px rgba(19, 43, 29, .12);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
+    img { display: block; width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    .container { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--gold); font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+    .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+    h1,h2,h3,p { margin-top: 0; }
+    h1,h2,h3 { font-family: var(--serif); font-weight: 600; line-height: 1.13; }
+    h2 { font-size: clamp(2.1rem, 4vw, 3.35rem); letter-spacing: -.025em; }
+    .section { padding: 100px 0; }
+    .section.soft { background: var(--cream); }
+    .section-head { max-width: 700px; margin-bottom: 42px; }
+    .section-head h2 { margin: 14px 0 16px; }
+    .section-head p { color: var(--muted); max-width: 650px; margin-bottom: 0; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 10px; padding: 14px 22px; border: 1px solid transparent; border-radius: 2px; font-size: .84rem; font-weight: 700; letter-spacing: .035em; transition: .2s ease; cursor: pointer; }
+    .btn-primary { color: #fff; background: var(--forest); }
+    .btn-primary:hover { background: var(--forest-dark); transform: translateY(-2px); }
+    .btn-outline { color: #fff; border-color: rgba(255,255,255,.65); background: transparent; }
+    .btn-outline:hover { background: #fff; color: var(--forest); }
+    .btn-gold { background: var(--gold); color: var(--forest-dark); }
+    .btn-gold:hover { background: var(--gold-light); }
+    .topbar { background: var(--forest-dark); color: rgba(255,255,255,.8); font-size: .73rem; letter-spacing: .04em; }
+    .topbar-inner { min-height: 36px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .topbar a:hover { color: #fff; }
+    header { position: sticky; top: 0; z-index: 50; background: rgba(255,254,250,.96); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(23,61,43,.09); }
+    .nav { height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 210px; }
+    .brand-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid var(--gold); color: var(--forest); font-family: var(--serif); font-size: 1.25rem; }
+    .brand-name { color: var(--forest); font-family: var(--serif); font-size: 1.02rem; line-height: 1.1; }
+    .brand-sub { display: block; margin-top: 4px; color: var(--muted); font-family: var(--sans); font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; }
+    .nav-links { display: flex; align-items: center; gap: clamp(13px, 2vw, 27px); }
+    .nav-links a { color: #47534b; font-size: .77rem; font-weight: 600; white-space: nowrap; }
+    .nav-links a:hover { color: var(--forest); }
+    .nav-cta { padding: 11px 15px; font-size: .73rem; }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: transparent; color: var(--forest); padding: 9px 12px; cursor: pointer; }
+    .hero { position: relative; min-height: 690px; display: flex; align-items: end; overflow: hidden; color: #fff; background: var(--forest-dark); }
+    .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,25,16,.82) 0%, rgba(8,25,16,.57) 48%, rgba(8,25,16,.12) 100%), linear-gradient(0deg, rgba(8,25,16,.48), transparent 55%), url("https://ik.imagekit.io/nyaradzi/farm-aerial-view.jpeg?updatedAt=1796335205946") center 48%/cover; transform: scale(1.015); }
+    .hero-content { position: relative; z-index: 1; width: 100%; padding: 105px 0 86px; }
+    .hero-copy { max-width: 740px; }
+    .hero .eyebrow { color: var(--gold-light); }
+    .hero h1 { margin: 20px 0 22px; font-size: clamp(3rem, 7vw, 5.9rem); letter-spacing: -.035em; }
+    .hero h1 span { display: block; color: var(--gold-light); font-style: italic; }
+    .hero-lead { max-width: 610px; color: rgba(255,255,255,.86); font-size: 1.04rem; }
+    .hero-location { margin: 24px 0 18px; color: rgba(255,255,255,.78); font-size: .77rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+    .hero-price { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; margin: 0 0 28px; }
+    .hero-price span { color: var(--gold-light); font-size: .68rem; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    .hero-price strong { color: #fff; font-family: var(--serif); font-size: clamp(1.9rem, 3.2vw, 2.65rem); font-weight: 600; line-height: 1.15; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-note { margin-top: 50px; display: flex; flex-wrap: wrap; gap: 26px; color: rgba(255,255,255,.78); font-size: .76rem; }
+    .hero-note span { display: flex; align-items: center; gap: 9px; }
+    .hero-note i { width: 5px; height: 5px; border-radius: 50%; background: var(--gold); }
+    .stats-strip { position: relative; z-index: 2; margin-top: -1px; background: var(--forest); color: #fff; }
+    .stats-grid { display: grid; grid-template-columns: repeat(4,1fr); }
+    .stat { padding: 27px 24px; border-right: 1px solid rgba(255,255,255,.15); }
+    .stat:first-child { padding-left: 0; }
+    .stat:last-child { border: 0; }
+    .stat strong { display: block; color: var(--gold-light); font-family: var(--serif); font-size: 2rem; font-weight: 600; line-height: 1.1; }
+    .stat span { display: block; margin-top: 7px; color: rgba(255,255,255,.72); font-size: .72rem; letter-spacing: .07em; text-transform: uppercase; }
+    .intro-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 75px; }
+    .intro-image { position: relative; min-height: 510px; }
+    .intro-image img { height: 510px; object-fit: cover; }
+    .image-caption { position: absolute; right: -24px; bottom: 26px; width: min(260px, 75%); padding: 22px 24px; background: var(--forest); color: #fff; box-shadow: var(--shadow); }
+    .image-caption strong { display: block; color: var(--gold-light); font-family: var(--serif); font-size: 1.45rem; }
+    .image-caption span { color: rgba(255,255,255,.75); font-size: .75rem; }
+    .intro-copy h2 { margin: 14px 0 22px; }
+    .intro-copy p { color: var(--muted); }
+    .intro-copy .lead { color: var(--ink); font-size: 1.08rem; }
+    .text-link { display: inline-flex; align-items: center; gap: 10px; margin-top: 14px; color: var(--forest); font-size: .82rem; font-weight: 700; border-bottom: 1px solid var(--gold); padding-bottom: 5px; }
+    .overview-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 55px; align-items: start; }
+    .overview-copy h2 { margin: 14px 0 18px; }
+    .overview-copy p { color: var(--muted); }
+    .spec-table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 10px 35px rgba(23,61,43,.06); }
+    .spec-table th,.spec-table td { padding: 15px 18px; border-bottom: 1px solid var(--line); text-align: left; font-size: .84rem; }
+    .spec-table th { width: 43%; color: var(--muted); font-weight: 500; }
+    .spec-table td { color: var(--forest); font-weight: 700; }
+    .spec-table tr:last-child th,.spec-table tr:last-child td { border-bottom: 0; }
+    .asset-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; }
+    .asset-card { background: #fff; border: 1px solid var(--line); transition: .25s ease; }
+    .asset-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+    .asset-card img { height: 225px; object-fit: cover; }
+    .asset-body { padding: 23px 23px 25px; }
+    .asset-number { color: var(--gold); font-size: .68rem; font-weight: 700; letter-spacing: .14em; }
+    .asset-body h3 { margin: 8px 0 9px; color: var(--forest); font-size: 1.45rem; }
+    .asset-body p { margin: 0; color: var(--muted); font-size: .86rem; }
+    .land-panel { display: grid; grid-template-columns: .8fr 1.2fr; background: var(--forest); color: #fff; }
+    .land-highlight { padding: 55px; background: var(--forest-2); }
+    .land-highlight strong { display: block; color: var(--gold-light); font-family: var(--serif); font-size: clamp(3.6rem,7vw,5.4rem); line-height: 1; }
+    .land-highlight span { display: block; margin-top: 14px; color: rgba(255,255,255,.72); font-size: .75rem; letter-spacing: .13em; text-transform: uppercase; }
+    .land-copy { padding: 55px 60px; }
+    .land-copy h2 { margin: 12px 0 18px; color: #fff; font-size: 2.5rem; }
+    .land-copy p { color: rgba(255,255,255,.75); }
+    .land-copy .notice { margin-top: 22px; padding: 15px 18px; border-left: 2px solid var(--gold); background: rgba(255,255,255,.07); color: rgba(255,255,255,.84); font-size: .8rem; }
+    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .location-photo { height: 420px; object-fit: cover; }
+    .location-copy h2 { margin: 14px 0 20px; }
+    .location-copy p { color: var(--muted); }
+    .location-list { list-style: none; padding: 0; margin: 25px 0 0; }
+    .location-list li { display: flex; gap: 13px; padding: 13px 0; border-bottom: 1px solid var(--line); color: #46534a; font-size: .87rem; }
+    .location-list li::before { content: "＋"; color: var(--gold); font-weight: 700; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(4,1fr); grid-auto-rows: 205px; gap: 12px; }
+    .gallery-item { position: relative; overflow: hidden; padding: 0; border: 0; background: #ddd; cursor: zoom-in; }
+    .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+    .gallery-item:nth-child(6) { grid-column: span 2; }
+    .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+    .gallery-item:hover img { transform: scale(1.06); }
+    .gallery-item::after { content: "View photograph ↗"; position: absolute; inset: auto 0 0; padding: 28px 14px 12px; text-align: left; color: #fff; font-size: .72rem; font-weight: 600; opacity: 0; background: linear-gradient(transparent,rgba(0,0,0,.6)); transition: .2s; }
+    .gallery-item:hover::after,.gallery-item:focus-visible::after { opacity: 1; }
+    .gallery-foot { margin-top: 20px; color: var(--muted); font-size: .76rem; }
+    .policy-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 55px; align-items: start; }
+    .policy-price { padding: 34px; background: var(--forest); color: #fff; }
+    .policy-price .amount { display: block; color: var(--gold-light); font-family: var(--serif); font-size: 3.2rem; }
+    .policy-price p { margin: 8px 0 0; color: rgba(255,255,255,.75); font-size: .83rem; }
+    .policy-copy h2 { margin: 12px 0 18px; }
+    .policy-copy p { color: var(--muted); }
+    .policy-terms { margin: 22px 0 0; padding: 0; list-style: none; }
+    .policy-terms li { position: relative; padding: 12px 0 12px 28px; border-bottom: 1px solid var(--line); color: #4d5951; font-size: .86rem; }
+    .policy-terms li::before { content: "✓"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+    .enquiry-section { background: var(--cream); }
+    .forms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: stretch; }
+    .form-card { padding: 32px; background: #fff; border: 1px solid var(--line); }
+    .form-card h3 { margin: 0 0 9px; color: var(--forest); font-size: 1.7rem; }
+    .form-card > p { min-height: 52px; color: var(--muted); font-size: .84rem; }
+    .embed-frame { width: 100%; min-height: 760px; border: 0; }
+    .cal-frame { width: 100%; height: 760px; overflow: hidden; }
+    .contact-band { padding: 60px 0; background: var(--forest-2); color: #fff; }
+    .contact-inner { display: flex; justify-content: space-between; align-items: center; gap: 35px; }
+    .contact-inner h2 { max-width: 620px; margin: 10px 0 0; font-size: clamp(2rem,4vw,3rem); }
+    .contact-details { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 22px; color: rgba(255,255,255,.82); font-size: .85rem; }
+    .contact-details a { border-bottom: 1px solid rgba(255,255,255,.35); }
+    footer { padding: 45px 0 25px; background: var(--forest-dark); color: rgba(255,255,255,.72); }
+    .footer-top { display: flex; justify-content: space-between; gap: 40px; padding-bottom: 35px; border-bottom: 1px solid rgba(255,255,255,.14); }
+    .footer-brand { max-width: 380px; }
+    .footer-brand .brand-name { color: #fff; }
+    .footer-brand p { margin: 17px 0 0; font-size: .8rem; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 17px 25px; align-content: start; font-size: .78rem; }
+    .footer-links a:hover { color: var(--gold-light); }
+    .copyright { display: flex; justify-content: space-between; gap: 20px; padding-top: 22px; font-size: .7rem; }
+    .lightbox { position: fixed; inset: 0; z-index: 100; display: none; place-items: center; padding: 30px; background: rgba(5,15,9,.94); }
+    .lightbox.open { display: grid; }
+    .lightbox img { max-width: min(1100px, 92vw); max-height: 82vh; width: auto; height: auto; object-fit: contain; }
+    .lightbox button { position: absolute; top: 22px; right: 25px; border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; padding: 10px 15px; cursor: pointer; }
+    .lightbox-caption { position: absolute; bottom: 18px; color: rgba(255,255,255,.8); font-size: .8rem; }
+    @media (max-width: 980px) {
+      .nav-links { gap: 12px; }
+      .nav-links a { font-size: .7rem; }
+      .brand { min-width: 175px; }
+      .nav-cta { display: none; }
+      .intro-grid,.overview-grid,.location-grid { gap: 38px; }
+      .asset-grid { grid-template-columns: repeat(2,1fr); }
+      .land-highlight { padding: 40px; }
+      .land-copy { padding: 40px; }
+    }
+    @media (max-width: 760px) {
+      .container { width: min(100% - 36px, var(--max)); }
+      .topbar-inner { justify-content: center; min-height: 34px; }
+      .topbar .topbar-location { display: none; }
+      .nav { height: 68px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 68px; left: 0; right: 0; padding: 18px 24px 24px; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); flex-direction: column; align-items: stretch; gap: 0; }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: .84rem; }
+      .hero { min-height: 650px; }
+      .hero::before { background-position: 58% center; background-image: linear-gradient(90deg,rgba(8,25,16,.82),rgba(8,25,16,.42)),linear-gradient(0deg,rgba(8,25,16,.5),transparent 60%),url("https://ik.imagekit.io/nyaradzi/farm-aerial-view.jpeg?updatedAt=1796335205946"); }
+      .hero-content { padding: 90px 0 65px; }
+      .hero h1 { font-size: clamp(2.8rem, 13vw, 4.4rem); }
+      .hero-note { gap: 13px 20px; margin-top: 35px; }
+      .stats-grid { grid-template-columns: repeat(2,1fr); }
+      .stat { padding: 20px 12px; border-bottom: 1px solid rgba(255,255,255,.15); }
+      .stat:first-child { padding-left: 12px; }
+      .stat:nth-child(2) { border-right: 0; }
+      .stat strong { font-size: 1.7rem; }
+      .section { padding: 72px 0; }
+      .intro-grid,.overview-grid,.location-grid,.policy-grid { grid-template-columns: 1fr; }
+      .intro-grid { gap: 42px; }
+      .intro-image,.intro-image img { min-height: 340px; height: 340px; }
+      .image-caption { right: 12px; bottom: -20px; }
+      .intro-copy { padding-top: 12px; }
+      .overview-grid { gap: 25px; }
+      .asset-grid { grid-template-columns: 1fr; gap: 15px; }
+      .asset-card { display: grid; grid-template-columns: 40% 60%; }
+      .asset-card img { height: 100%; min-height: 190px; }
+      .asset-body { padding: 18px; }
+      .land-panel { grid-template-columns: 1fr; }
+      .land-highlight,.land-copy { padding: 35px 28px; }
+      .land-copy h2 { font-size: 2.1rem; }
+      .location-grid { gap: 32px; }
+      .location-photo { height: 300px; }
+      .gallery-grid { grid-template-columns: repeat(2,1fr); grid-auto-rows: 155px; gap: 8px; }
+      .gallery-item:first-child { grid-column: span 2; grid-row: span 2; }
+      .gallery-item:nth-child(6) { grid-column: span 1; }
+      .policy-grid { gap: 25px; }
+      .policy-price { padding: 28px; }
+      .policy-price .amount { font-size: 2.7rem; }
+      .forms-grid { grid-template-columns: 1fr; }
+      .form-card { padding: 22px; }
+      .form-card > p { min-height: 0; }
+      .embed-frame { min-height: 900px; }
+      .cal-frame { height: 720px; }
+      .contact-inner,.footer-top,.copyright { flex-direction: column; align-items: flex-start; }
+      .contact-inner { gap: 25px; }
+      .footer-top { gap: 28px; }
+    }
+    @media (max-width: 390px) {
+      .brand-name { font-size: .9rem; }
+      .brand { min-width: 0; }
+      .hero-actions .btn { width: 100%; }
+      .asset-card { grid-template-columns: 1fr; }
+      .asset-card img { height: 190px; }
+      .spec-table th,.spec-table td { padding: 12px 10px; font-size: .78rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-location">MUWAYA VILLAGE · KAPIRI MPOSHI · ZAMBIA</span>
+      <span>Enquiries & viewings: <a href="tel:+260571995418">+260 571 995 418</a></span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Agricultural Farm for Sale home">
+        <span class="brand-mark">F</span>
+        <span class="brand-name">Agricultural Farm<span class="brand-sub">Muwaya · Kapiri Mposhi</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰ Menu</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#overview">Farm Overview</a>
+        <a href="#assets">Assets</a>
+        <a href="#land">Land</a>
+        <a href="#location">Location</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="#viewing">Request a Viewing</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <span class="eyebrow">An agricultural opportunity in Central Province</span>
+          <h1>Agricultural Farm <span>For Sale</span></h1>
+          <p class="hero-lead">Explore an established agricultural holding with orchard plantings, livestock, water infrastructure and farm accommodation in the Muwaya area of Kapiri Mposhi.</p>
+          <p class="hero-location">Muwaya Village · Nkole Chiefdom · Kapiri Mposhi · Zambia</p>
+          <div class="hero-price" aria-label="Asking price">
+            <span>Asking Price</span>
+            <strong>K1,700,000</strong>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#viewing">Arrange a Physical Viewing <span>→</span></a>
+            <a class="btn btn-outline" href="#overview">Explore the Farm</a>
+          </div>
+          <div class="hero-note">
+            <span><i></i> 50 acres</span>
+            <span><i></i> Orchard & livestock</span>
+            <span><i></i> Water infrastructure</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats-strip">
+      <div class="container stats-grid">
+        <div class="stat"><strong>50</strong><span>Acres · stated total farm area</span></div>
+        <div class="stat"><strong>~600</strong><span>Fruit trees in the orchard</span></div>
+        <div class="stat"><strong>32</strong><span>Cattle reported on the farm</span></div>
+        <div class="stat"><strong>15</strong><span>Goats reported on the farm</span></div>
+      </div>
+    </div>
+
+    <section class="section" id="overview">
+      <div class="container intro-grid">
+        <div class="intro-image">
+          <img src="https://ik.imagekit.io/nyaradzi/mango-orchard-wide.jpeg?updatedAt=1796335209023" alt="Wide view of mango orchard on the farm" loading="lazy">
+          <div class="image-caption"><strong>50 acres</strong><span>A farm opportunity in Muwaya, Kapiri Mposhi</span></div>
+        </div>
+        <div class="intro-copy">
+          <span class="eyebrow">The opportunity</span>
+          <h2>A working agricultural setting with room to grow</h2>
+          <p class="lead">Set in Muwaya Village within Nkole Chiefdom, this agricultural farm brings together productive orchard plantings, livestock and practical farm infrastructure.</p>
+          <p>The farm includes an orchard of approximately two hectares with around 600 fruit trees, reported cattle and goats, a farmhouse, workers' accommodation and water infrastructure. The combination offers a prospective buyer an existing agricultural base to assess and develop in line with their plans.</p>
+          <p>Photographs throughout this website provide an overview of the farm's visible crops, orchard, livestock, buildings and infrastructure. Prospective buyers are encouraged to review the information before arranging a physical inspection.</p>
+          <a class="text-link" href="#assets">Discover the farm's assets <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft">
+      <div class="container overview-grid">
+        <div class="overview-copy">
+          <span class="eyebrow">At a glance</span>
+          <h2>Farm specifications</h2>
+          <p>The following summary reflects the farm information supplied for marketing. Quantities and infrastructure should be independently inspected and verified by prospective purchasers as part of their due diligence.</p>
+        </div>
+        <div>
+          <table class="spec-table" aria-label="Farm specifications">
+            <tbody>
+              <tr><th>Location</th><td>Muwaya Village, Kapiri Mposhi</td></tr>
+              <tr><th>Traditional authority</th><td>Nkole Chiefdom</td></tr>
+              <tr><th>Province</th><td>Central Province, Zambia</td></tr>
+              <tr><th>Total farm area</th><td>50 acres</td></tr>
+              <tr><th>Orchard</th><td>Approx. 2 hectares</td></tr>
+              <tr><th>Fruit trees</th><td>Approx. 600</td></tr>
+              <tr><th>Cattle</th><td>32 reported</td></tr>
+              <tr><th>Goats</th><td>15 reported</td></tr>
+              <tr><th>Farmhouse</th><td>1</td></tr>
+              <tr><th>Workers' accommodation</th><td>5 units reported</td></tr>
+              <tr><th>Water</th><td>Solar borehole, tank & backup borehole</td></tr>
+              <tr><th>Other infrastructure</th><td>Diesel hammer mill</td></tr>
+              <tr><th>Fencing</th><td>Currently not fenced</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="assets">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Infrastructure & productive assets</span>
+          <h2>A range of agricultural assets already on site</h2>
+          <p>Explore the main components of the farm, from orchard plantings and livestock to water supply and accommodation.</p>
+        </div>
+        <div class="asset-grid">
+          <article class="asset-card">
+            <img src="https://ik.imagekit.io/nyaradzi/mixed-fruit-orchard.jpeg?updatedAt=1796335217914" alt="Mixed fruit orchard" loading="lazy">
+            <div class="asset-body"><span class="asset-number">01 / ORCHARD</span><h3>Fruit orchard</h3><p>Approximately two hectares of orchard with around 600 fruit trees. Photographs include mango, orange and mixed orchard views.</p></div>
+          </article>
+          <article class="asset-card">
+            <img src="https://ik.imagekit.io/nyaradzi/cattle-herd.jpeg?updatedAt=1796335219335" alt="Cattle herd on the farm" loading="lazy">
+            <div class="asset-body"><span class="asset-number">02 / LIVESTOCK</span><h3>Cattle</h3><p>32 cattle have been reported as part of the farm's livestock. Buyers can confirm the current herd during due diligence.</p></div>
+          </article>
+          <article class="asset-card">
+            <img src="https://ik.imagekit.io/nyaradzi/Goats%20(2).jpeg?updatedAt=1796335222275" alt="Goats on the farm" loading="lazy">
+            <div class="asset-body"><span class="asset-number">03 / LIVESTOCK</span><h3>Goats</h3><p>15 goats have been reported. The gallery also includes photographs of poultry; no poultry quantity is advertised.</p></div>
+          </article>
+          <article class="asset-card">
+            <img src="https://ik.imagekit.io/nyaradzi/solar-borehole.jpeg?updatedAt=1796335215843" alt="Solar-powered borehole installation" loading="lazy">
+            <div class="asset-body"><span class="asset-number">04 / WATER</span><h3>Water infrastructure</h3><p>A solar-powered borehole and water tank, together with a second backup borehole reported as cased to 70 metres.</p></div>
+          </article>
+          <article class="asset-card">
+            <img src="https://ik.imagekit.io/nyaradzi/farmhouse-exterior.jpeg?updatedAt=1796335198883" alt="Farmhouse exterior" loading="lazy">
+            <div class="asset-body"><span class="asset-number">05 / ACCOMMODATION</span><h3>Farmhouse & staff units</h3><p>One farmhouse and five workers' accommodation units have been reported among the farm's existing structures.</p></div>
+          </article>
+          <article class="asset-card">
+            <img src="https://ik.imagekit.io/nyaradzi/Corn%20(1).jpeg?updatedAt=1796335218708" alt="Maize crop" loading="lazy">
+            <div class="asset-body"><span class="asset-number">06 / AGRICULTURE</span><h3>Cultivation potential</h3><p>The supplied gallery includes photographs of tomatoes and maize, illustrating agricultural activity and the types of crops represented in the farm photographs.</p></div>
+          </article>
+        </div>
+        <div style="margin-top:22px;padding:20px 22px;background:var(--cream);border-left:2px solid var(--gold);color:var(--muted);font-size:.82rem;">
+          Additional infrastructure reported by the owner includes a diesel-powered hammer mill. Its condition, capacity and operational status should be confirmed during inspection. The farm is currently not fenced.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="land">
+      <div class="container">
+        <div class="land-panel">
+          <div class="land-highlight">
+            <strong>50</strong>
+            <span>Acres · total farm area as provided</span>
+          </div>
+          <div class="land-copy">
+            <span class="eyebrow">Land & documentation</span>
+            <h2>Review the land details with confidence</h2>
+            <p>The farm is being marketed as a 50-acre agricultural holding in Muwaya Village, Nkole Chiefdom, Kapiri Mposhi.</p>
+            <p>Land tenure, title boundaries, measurements and any customary-land interests must be checked against the original documents and relevant authorities. Prospective purchasers should independently verify the extent of land being transferred, the status of title and any consents or approvals required before entering into a transaction.</p>
+            <div class="notice">The website does not represent that all 50 acres are titled or make an unverified claim about the division between titled and customary land. Supporting documentation should be made available for serious buyer due diligence.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft" id="location">
+      <div class="container location-grid">
+        <img class="location-photo" src="https://ik.imagekit.io/nyaradzi/farm-aerial-view.jpeg?updatedAt=1796335205946" alt="Aerial view of the agricultural farm" loading="lazy">
+        <div class="location-copy">
+          <span class="eyebrow">Location</span>
+          <h2>Muwaya Village, Kapiri Mposhi</h2>
+          <p>The farm is located in Muwaya Village, within Nkole Chiefdom, in Kapiri Mposhi District, Central Province, Zambia.</p>
+          <p>Its rural setting provides a base for agricultural activity. Buyers should arrange a viewing to assess the access route, surrounding area, boundaries and site conditions directly.</p>
+          <ul class="location-list">
+            <li>Muwaya Village</li>
+            <li>Nkole Chiefdom</li>
+            <li>Kapiri Mposhi District</li>
+            <li>Central Province, Zambia</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Photographic gallery</span>
+          <h2>Explore the farm in pictures</h2>
+          <p>A selection of photographs showing the orchard, crops, livestock, water infrastructure and buildings. Select any image to view it larger.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/farm-aerial-view.jpeg?updatedAt=1796335205946" data-caption="Aerial view of the farm"><img src="https://ik.imagekit.io/nyaradzi/farm-aerial-view.jpeg?updatedAt=1796335205946" alt="Aerial view of the farm" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/mango-trees-fruit.jpeg?updatedAt=1796335225893" data-caption="Mango trees with fruit"><img src="https://ik.imagekit.io/nyaradzi/mango-trees-fruit.jpeg?updatedAt=1796335225893" alt="Mango trees with fruit" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/orange-orchard.jpeg?updatedAt=1796335218621" data-caption="Orange orchard"><img src="https://ik.imagekit.io/nyaradzi/orange-orchard.jpeg?updatedAt=1796335218621" alt="Orange orchard" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/mixed-fruit-orchard.jpeg?updatedAt=1796335217914" data-caption="Mixed fruit orchard"><img src="https://ik.imagekit.io/nyaradzi/mixed-fruit-orchard.jpeg?updatedAt=1796335217914" alt="Mixed fruit orchard" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/mango-orchard-wide.jpeg?updatedAt=1796335209023" data-caption="Wide view of mango orchard"><img src="https://ik.imagekit.io/nyaradzi/mango-orchard-wide.jpeg?updatedAt=1796335209023" alt="Wide view of mango orchard" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Tomatoes%20%20(3).jpeg?updatedAt=1796335227082" data-caption="Tomato crop photograph"><img src="https://ik.imagekit.io/nyaradzi/Tomatoes%20%20(3).jpeg?updatedAt=1796335227082" alt="Tomato crop" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Tomatoes%20%20(1).jpeg?updatedAt=1796335220055" data-caption="Tomato crop photograph"><img src="https://ik.imagekit.io/nyaradzi/Tomatoes%20%20(1).jpeg?updatedAt=1796335220055" alt="Tomatoes" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Corn%20(1).jpeg?updatedAt=1796335218708" data-caption="Maize crop photograph"><img src="https://ik.imagekit.io/nyaradzi/Corn%20(1).jpeg?updatedAt=1796335218708" alt="Maize crop" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Corn%20(2).jpeg?updatedAt=1796335217073" data-caption="Maize crop photograph"><img src="https://ik.imagekit.io/nyaradzi/Corn%20(2).jpeg?updatedAt=1796335217073" alt="Maize" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Tomatoes%20%20(2).jpeg?updatedAt=1796335215081" data-caption="Tomato crop photograph"><img src="https://ik.imagekit.io/nyaradzi/Tomatoes%20%20(2).jpeg?updatedAt=1796335215081" alt="Tomato crop" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/cattle-herd.jpeg?updatedAt=1796335219335" data-caption="Cattle herd"><img src="https://ik.imagekit.io/nyaradzi/cattle-herd.jpeg?updatedAt=1796335219335" alt="Cattle herd" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/cattle-herd%202.jpeg?updatedAt=1796335217558" data-caption="Cattle herd"><img src="https://ik.imagekit.io/nyaradzi/cattle-herd%202.jpeg?updatedAt=1796335217558" alt="Cattle herd" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Goats%20(2).jpeg?updatedAt=1796335222275" data-caption="Goats"><img src="https://ik.imagekit.io/nyaradzi/Goats%20(2).jpeg?updatedAt=1796335222275" alt="Goats" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/goats.jpeg?updatedAt=1796335212170" data-caption="Goats"><img src="https://ik.imagekit.io/nyaradzi/goats.jpeg?updatedAt=1796335212170" alt="Goats" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Poultry.jpeg?updatedAt=1796335202118" data-caption="Poultry photograph"><img src="https://ik.imagekit.io/nyaradzi/Poultry.jpeg?updatedAt=1796335202118" alt="Poultry" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Chicken.jpeg?updatedAt=1796335201546" data-caption="Chicken photograph"><img src="https://ik.imagekit.io/nyaradzi/Chicken.jpeg?updatedAt=1796335201546" alt="Chicken" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/solar-borehole.jpeg?updatedAt=1796335215843" data-caption="Solar-powered borehole"><img src="https://ik.imagekit.io/nyaradzi/solar-borehole.jpeg?updatedAt=1796335215843" alt="Solar-powered borehole" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Tank%20(2).jpeg?updatedAt=1796335208472" data-caption="Water storage tank"><img src="https://ik.imagekit.io/nyaradzi/Tank%20(2).jpeg?updatedAt=1796335208472" alt="Water storage tank" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/farmhouse-exterior.jpeg?updatedAt=1796335198883" data-caption="Farmhouse exterior"><img src="https://ik.imagekit.io/nyaradzi/farmhouse-exterior.jpeg?updatedAt=1796335198883" alt="Farmhouse exterior" loading="lazy"></button>
+          <button class="gallery-item" data-full="https://ik.imagekit.io/nyaradzi/Shelter.jpeg?updatedAt=1796335187007" data-caption="Farm shelter structure"><img src="https://ik.imagekit.io/nyaradzi/Shelter.jpeg?updatedAt=1796335187007" alt="Farm shelter structure" loading="lazy"></button>
+        </div>
+        <p class="gallery-foot">20 photographs supplied for this listing. Images are presented as supplied; prospective buyers should verify current conditions during inspection.</p>
+      </div>
+    </section>
+
+    <section class="section soft" id="viewing">
+      <div class="container policy-grid">
+        <div class="policy-price">
+          <span class="eyebrow">Physical inspection</span>
+          <span class="amount">K1,000</span>
+          <strong>Viewing deposit</strong>
+          <p>Required before a physical inspection can be confirmed.</p>
+        </div>
+        <div class="policy-copy">
+          <span class="eyebrow">Viewing arrangements</span>
+          <h2>A clear process for serious buyers</h2>
+          <p>The viewing deposit contributes towards transportation, fuel and logistical expenses involved in travelling to the Farm. The farm's key details, photographs, available assets and asking price are provided on this website to help you assess the opportunity before requesting an inspection.</p>
+          <ul class="policy-terms">
+            <li>If you proceed with purchasing the Farm, the K1,000 will be deducted from the agreed purchase price. It is not an additional charge.</li>
+            <li>If you decide not to proceed after viewing, the K1,000 will be retained to cover viewing and transportation expenses.</li>
+            <li>The deposit is non-refundable if you withdraw your interest or decide against purchasing.</li>
+            <li>All viewing requests are subject to review and approval. Payment instructions are provided after your request has been reviewed.</li>
+            <li>An appointment is only confirmed once payment has been verified.</li>
+          </ul>
+          <p style="margin-top:18px;font-size:.8rem;">By requesting a viewing, you acknowledge and accept these terms.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section enquiry-section" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Buyer enquiries & viewing requests</span>
+          <h2>Take the next step</h2>
+          <p>Submit an enquiry for further information, or request a physical viewing. Viewing requests are reviewed before payment instructions and final confirmation are issued.</p>
+        </div>
+        <div class="forms-grid">
+          <div class="form-card">
+            <h3>Farm enquiry</h3>
+            <p>Tell us a little about your interest in the agricultural farm. Use this form for purchase, investment and general enquiries.</p>
+            <iframe data-tally-src="https://tally.so/embed/KplZzz?hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="973" frameborder="0" marginheight="0" marginwidth="0" title="Farm – Property Enquiry Form"></iframe>
+          </div>
+          <div class="form-card">
+            <h3>Physical property viewing</h3>
+            <p>Request a suitable viewing appointment. Your request is subject to review; payment instructions follow after it has been reviewed.</p>
+            <div style="width:100%;height:760px;overflow:auto" id="my-cal-inline-physical-property-viewing"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">Speak directly</span>
+          <h2>Interested in the agricultural farm?</h2>
+          <div class="contact-details">
+            <a href="tel:+260571995418">Call: +260 571 995 418</a>
+            <a href="https://wa.me/260571995418" target="_blank" rel="noopener">WhatsApp: +260 571 995 418</a>
+            <a href="mailto:Depstercooper@gmail.com">Depstercooper@gmail.com</a>
+          </div>
+        </div>
+        <a class="btn btn-gold" href="https://wa.me/260571995418?text=Hello%2C%20I%20am%20enquiring%20about%20the%20agricultural%20farm%20for%20sale%20in%20Muwaya." target="_blank" rel="noopener">Send a WhatsApp Enquiry →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home">
+            <span class="brand-mark" style="color:#fff;border-color:var(--gold)">F</span>
+            <span class="brand-name">Agricultural Farm<span class="brand-sub" style="color:rgba(255,255,255,.55)">Muwaya · Kapiri Mposhi</span></span>
+          </a>
+          <p>Agricultural farm for sale in Muwaya Village, Nkole Chiefdom, Kapiri Mposhi, Central Province, Zambia.</p>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#overview">Farm Overview</a><a href="#assets">Assets</a><a href="#land">Land & Documentation</a><a href="#location">Location</a><a href="#gallery">Gallery</a><a href="#viewing">Request a Viewing</a><a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="copyright">
+        <span>© <span id="year"></span> Agricultural Farm for Sale. All rights reserved.</span>
+        <span>Muwaya Village · Kapiri Mposhi · Zambia</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph viewer">
+    <button id="lightboxClose" aria-label="Close photograph">Close ✕</button>
+    <img id="lightboxImage" src="" alt="">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '✕ Close' : '☰ Menu';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰ Menu';
+    }));
+
+    // Gallery lightbox
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        lightboxImage.src = item.dataset.full;
+        lightboxImage.alt = item.dataset.caption || 'Farm photograph';
+        lightboxCaption.textContent = item.dataset.caption || '';
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightboxImage.src = '';
+      document.body.style.overflow = '';
+    }
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeLightbox(); });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Tally embed loader -->
+  <script>
+    var d = document, w = "https://tally.so/widgets/embed.js";
+    var v = function () {
+      if (typeof Tally !== "undefined") {
+        Tally.loadEmbeds();
+      } else {
+        d.querySelectorAll('iframe[data-tally-src]:not([src])').forEach(function (e) {
+          try {
+            if (/^https?:$/.test(new URL(e.dataset.tallySrc, d.baseURI).protocol)) e.src = e.dataset.tallySrc;
+          } catch (r) {}
+        });
+      }
+    };
+    if (typeof Tally !== "undefined") v();
+    else if (d.querySelector('script[src="' + w + '"]') == null) {
+      var s = d.createElement("script");
+      s.src = w; s.onload = v; s.onerror = v; d.body.appendChild(s);
+    }
+  </script>
+
+  <!-- Cal.com inline embed -->
+  <script type="text/javascript">
+    (function (C, A, L) {
+      let p = function (a, ar) { a.q.push(ar); };
+      let d = C.document;
+      C.Cal = C.Cal || function () {
+        let cal = C.Cal;
+        let ar = arguments;
+        if (!cal.loaded) {
+          cal.ns = {}; cal.q = cal.q || [];
+          d.head.appendChild(d.createElement("script")).src = A;
+          cal.loaded = true;
+        }
+        if (ar[0] === L) {
+          const api = function () { p(api, arguments); };
+          const namespace = ar[1];
+          api.q = api.q || [];
+          if (typeof namespace === "string") {
+            cal.ns[namespace] = cal.ns[namespace] || api;
+            p(cal.ns[namespace], ar);
+            p(cal, ["initNamespace", namespace]);
+          } else p(cal, ar);
+          return;
+        }
+        p(cal, ar);
+      };
+    })(window, "https://app.cal.com/embed/embed.js", "init");
+    Cal("init", "physical-property-viewing", { origin: "https://app.cal.com" });
+    Cal.config = Cal.config || {};
+    Cal.config.forwardQueryParams = true;
+    Cal.ns["physical-property-viewing"]("inline", {
+      elementOrSelector: "#my-cal-inline-physical-property-viewing",
+      config: { layout: "month_view", useSlotsViewOnSmallScreen: "true" },
+      calLink: "depster-cooper-h3iufp/physical-property-viewing"
+    });
+    Cal.ns["physical-property-viewing"]("ui", {
+      hideEventTypeDetails: false,
+      layout: "month_view"
+    });
+  </script>
+</body>
+</html>
